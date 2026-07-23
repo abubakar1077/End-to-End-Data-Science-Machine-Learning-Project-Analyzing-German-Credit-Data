@@ -69,5 +69,5 @@ The model is trained on 8 core demographic and financial attributes:
 - **Machine Learning**: [Scikit-Learn](https://scikit-learn.org/) (`ExtraTreesClassifier`, `LabelEncoder`)
 - **Model Serialization**: [Joblib](https://joblib.readthedocs.io/)
 - **Web Deployment**: [Streamlit](https://streamlit.io/)
-git clone [https://github.com/YOUR_USERNAME/End-to-End-Data-Science-Machine-Learning-Project-Analyzing-German-Credit-Data.git](https://github.com/YOUR_USERNAME/End-to-End-Data-Science-Machine-Learning-Project-Analyzing-German-Credit-Data.git)
+(https://github.com/YOUR_USERNAME/End-to-End-Data-Science-Machine-Learning-Project-Analyzing-German-Credit-Data.git)
 cd End-to-End-Data-Science-Machine-Learning-Project-Analyzing-German-Credit-Data
